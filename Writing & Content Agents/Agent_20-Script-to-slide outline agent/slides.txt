@@ -1,0 +1,23 @@
+Slide Outline (2025-12-31)
+=============================================
+
+Slide 1: Introduction to AI Agents
+- Autonomous systems capable of planning, reasoning, and acting toward goals
+- Adapt to changing conditions unlike traditional software
+
+Slide 2: Components of AI Agents
+- - Perception: gathering data from the environment
+- - Reasoning: processing and interpreting that data
+- - Action: making decisions based on processed data
+
+Slide 3: Types of AI Agents
+- - Simple Reflex Agents
+- - Model-Based Reflex Agents
+- - Goal Regret Minimization Agents
+- - Utility-Based Agents
+
+Slide 4: Importance of AI Agents in Industries
+- - Improved efficiency and productivity
+- - Enhanced decision-making processes
+- - Automation of repetitive tasks
+

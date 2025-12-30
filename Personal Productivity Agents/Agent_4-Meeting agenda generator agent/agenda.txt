@@ -1,0 +1,27 @@
+Meeting Agenda (2025-12-30)
+=============================================
+
+Title: Q1 Product Planning
+Objective: Decide priorities for Q1 roadmap and align teams
+Duration: 60 minutes
+
+1. Review Q4 performance (10 min)
+   Owner: Product Manager
+   Outcome: Summarize key insights and lessons learned
+
+2. Discuss customer feedback and market trends (15 min)
+   Owner: Marketing Lead
+   Outcome: Identify emerging needs and preferences
+
+3. Prioritize top 3 features for Q1 (20 min)
+   Owner: Product Team
+   Outcome: Reach consensus on the top priorities
+
+4. Assign feature development to teams (10 min)
+   Owner: Engineering Lead
+   Outcome: Distribute tasks based on expertise and capacity
+
+5. Align marketing efforts with product priorities (10 min)
+   Owner: Marketing Team
+   Outcome: Agree on promotional strategies for each priority feature
+

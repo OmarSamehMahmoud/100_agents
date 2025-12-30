@@ -1,0 +1,33 @@
+Extracted Action Items (2025-12-30)
+=============================================
+
+1. Finalize the onboarding checklist
+   Owner: Unassigned
+   Deadline: Next Friday
+   Priority: High
+   Source: We agreed to finalize the onboarding checklist by next Friday.
+
+2. Follow up with the vendor about pricing
+   Owner: Unassigned
+   Deadline: Not specified
+   Priority: Medium
+   Source: Someone should follow up with the vendor about pricing.
+
+3. Prepare a launch email for Marketing
+   Owner: Marketing
+   Deadline: Not specified
+   Priority: Medium
+   Source: Marketing needs to prepare a launch email.
+
+4. Gather more user feedback on the new feature
+   Owner: Unassigned
+   Deadline: Not specified
+   Priority: High
+   Source: The new feature looks promising, but we need more user feedback.
+
+5. Plan the release for April
+   Owner: Unassigned
+   Deadline: April
+   Priority: High
+   Source: Decided to move the release to April.
+

@@ -1,0 +1,20 @@
+Email Summary (2025-12-30)
+========================================
+
+SUMMARY:
+The client has requested an earlier delivery date for the initial prototype (March 10). Design must finalize assets by March 5. Engineering is asked to prioritize API integration this week with a progress review on Friday.
+
+KEY POINTS:
+- Earlier delivery date for initial prototype
+- Design needs to finalize assets by March 5
+- Engineering should prioritize API integration
+
+ACTION ITEMS:
+- Finalize design assets by March 5
+- Prioritize API integration this week
+
+DEADLINES:
+- March 5
+- This week (upcoming days)
+
+URGENCY: High

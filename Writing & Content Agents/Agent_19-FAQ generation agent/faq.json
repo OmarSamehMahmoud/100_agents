@@ -1,0 +1,36 @@
+{
+  "faqs": [
+    {
+      "question": "Do I need prior AI experience to enroll in the AI Agent Productivity Course?",
+      "answer": "No, our course is designed for professionals new to AI. We start from the basics and gradually build up your understanding."
+    },
+    {
+      "question": "How much time does it take to complete the AI Agent Productivity Course?",
+      "answer": "The duration varies depending on your pace, but our self-paced course is designed to be completed within 6-8 weeks if you dedicate around 10 hours per week."
+    },
+    {
+      "question": "Is the AI Agent Productivity Course theoretical or practical?",
+      "answer": "Our course combines both theory and practice. You'll learn concepts through lectures, followed by hands-on exercises to apply what you've learned."
+    },
+    {
+      "question": "What tools will I be using in the AI Agent Productivity Course?",
+      "answer": "We cover a range of popular AI tools such as Python, TensorFlow, PyTorch, and scikit-learn. By the end of the course, you'll have practical experience with these tools."
+    },
+    {
+      "question": "What kind of projects will I work on during the AI Agent Productivity Course?",
+      "answer": "You'll complete a series of projects designed to reinforce your understanding of various AI concepts and techniques. These projects cover areas like data preprocessing, machine learning algorithms, deep learning, and more."
+    },
+    {
+      "question": "Will I receive any certification upon completion of the AI Agent Productivity Course?",
+      "answer": "Yes, upon successful completion of the course, you'll receive a certificate of completion that can help demonstrate your newfound skills to potential employers."
+    },
+    {
+      "question": "What level of support will I get during the AI Agent Productivity Course?",
+      "answer": "You'll have access to our dedicated support team and community forum for any questions or issues you encounter during the course. We strive to provide timely and helpful responses."
+    },
+    {
+      "question": "Can I access the course materials anytime, anywhere?",
+      "answer": "Yes, our course is delivered online, so you can access the materials from any device with an internet connection at your convenience."
+    }
+  ]
+}

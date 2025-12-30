@@ -1,0 +1,37 @@
+{
+  "meeting_title": "Q1 Product Planning",
+  "objective": "Decide priorities for Q1 roadmap and align teams",
+  "total_duration_minutes": 60,
+  "agenda": [
+    {
+      "topic": "Review Q4 performance",
+      "time_minutes": 10,
+      "owner": "Product Manager",
+      "outcome": "Summarize key insights and lessons learned"
+    },
+    {
+      "topic": "Discuss customer feedback and market trends",
+      "time_minutes": 15,
+      "owner": "Marketing Lead",
+      "outcome": "Identify emerging needs and preferences"
+    },
+    {
+      "topic": "Prioritize top 3 features for Q1",
+      "time_minutes": 20,
+      "owner": "Product Team",
+      "outcome": "Reach consensus on the top priorities"
+    },
+    {
+      "topic": "Assign feature development to teams",
+      "time_minutes": 10,
+      "owner": "Engineering Lead",
+      "outcome": "Distribute tasks based on expertise and capacity"
+    },
+    {
+      "topic": "Align marketing efforts with product priorities",
+      "time_minutes": 10,
+      "owner": "Marketing Team",
+      "outcome": "Agree on promotional strategies for each priority feature"
+    }
+  ]
+}

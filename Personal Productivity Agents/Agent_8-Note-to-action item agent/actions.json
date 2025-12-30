@@ -1,0 +1,39 @@
+{
+  "actions": [
+    {
+      "action": "Finalize the onboarding checklist",
+      "owner": "Unassigned",
+      "deadline": "Next Friday",
+      "priority": "High",
+      "source_context": "We agreed to finalize the onboarding checklist by next Friday."
+    },
+    {
+      "action": "Follow up with the vendor about pricing",
+      "owner": "Unassigned",
+      "deadline": "Not specified",
+      "priority": "Medium",
+      "source_context": "Someone should follow up with the vendor about pricing."
+    },
+    {
+      "action": "Prepare a launch email for Marketing",
+      "owner": "Marketing",
+      "deadline": "Not specified",
+      "priority": "Medium",
+      "source_context": "Marketing needs to prepare a launch email."
+    },
+    {
+      "action": "Gather more user feedback on the new feature",
+      "owner": "Unassigned",
+      "deadline": "Not specified",
+      "priority": "High",
+      "source_context": "The new feature looks promising, but we need more user feedback."
+    },
+    {
+      "action": "Plan the release for April",
+      "owner": "Unassigned",
+      "deadline": "April",
+      "priority": "High",
+      "source_context": "Decided to move the release to April."
+    }
+  ]
+}

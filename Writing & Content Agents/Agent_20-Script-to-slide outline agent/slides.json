@@ -1,0 +1,36 @@
+{
+  "slides": [
+    {
+      "title": "Introduction to AI Agents",
+      "bullets": [
+        "Autonomous systems capable of planning, reasoning, and acting toward goals",
+        "Adapt to changing conditions unlike traditional software"
+      ]
+    },
+    {
+      "title": "Components of AI Agents",
+      "bullets": [
+        "- Perception: gathering data from the environment",
+        "- Reasoning: processing and interpreting that data",
+        "- Action: making decisions based on processed data"
+      ]
+    },
+    {
+      "title": "Types of AI Agents",
+      "bullets": [
+        "- Simple Reflex Agents",
+        "- Model-Based Reflex Agents",
+        "- Goal Regret Minimization Agents",
+        "- Utility-Based Agents"
+      ]
+    },
+    {
+      "title": "Importance of AI Agents in Industries",
+      "bullets": [
+        "- Improved efficiency and productivity",
+        "- Enhanced decision-making processes",
+        "- Automation of repetitive tasks"
+      ]
+    }
+  ]
+}

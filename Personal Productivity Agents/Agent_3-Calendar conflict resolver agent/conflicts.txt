@@ -1,0 +1,23 @@
+Calendar Conflict Report
+========================================
+
+- Conflict between Team Sync and Client Call
+  Type: overlap, Severity: high
+  Suggested Action: Reschedule Client Call to start at 10:30 and end at 11:30, or consider merging both events if possible.
+
+- Conflict between Client Call and Code Review
+  Type: no_buffer, Severity: high
+  Suggested Action: Reschedule Code Review to 2025-12-23 11:30:00
+
+- Conflict between Code Review and Deep Work Block
+  Type: no_buffer, Severity: high
+  Suggested Action: Shift Code Review to 13:00-13:30.
+
+- Conflict between Deep Work Block and Lunch
+  Type: overlap, Severity: high
+  Suggested Action: Reschedule lunch from 12:30 to 13:15.
+
+- Conflict between Lunch and Weekly Planning
+  Type: no_buffer, Severity: medium
+  Suggested Action: Reschedule Weekly Planning to start at 13:15.
+
